@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|c:\\users\\d1ff\\source\\repos\\librarydatagrid\\librarydatagrid\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:librarydatagrid\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:LibraryDataGrid\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|c:\\users\\d1ff\\source\\repos\\librarydatagrid\\librarydatagrid\\bookdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:librarydatagrid\\bookdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\BookDialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryDataGrid\\BookDialog.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:LibraryDataGrid\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:LibraryDataGrid\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\Model\\LibraryModel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:LibraryDataGrid\\Model\\LibraryModel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{506DBA0F-5D96-4E41-8DB0-0740263F2531}|LibraryDataGrid\\LibraryDataGrid.csproj|solutionrelative:LibraryDataGrid\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\BookDialog.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\BookDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\BookDialog.xaml.cs*",
+              "RelativeToolTip": "LibraryDataGrid\\BookDialog.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T06:40:55.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\App.xaml",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml*",
+              "RelativeToolTip": "LibraryDataGrid\\App.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T05:57:36.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "LibraryDataGrid\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:47:19.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\MainWindow.xaml*",
+              "RelativeToolTip": "LibraryDataGrid\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T05:47:20.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\BookDialog.xaml",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\BookDialog.xaml",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\BookDialog.xaml*",
+              "RelativeToolTip": "LibraryDataGrid\\BookDialog.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-01T06:40:55.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.config",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\App.config",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.config",
+              "RelativeToolTip": "LibraryDataGrid\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAADUAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-01T06:04:46.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\App.xaml.cs",
+              "RelativeToolTip": "LibraryDataGrid\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:55:49.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibraryModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\Model\\LibraryModel.edmx",
+              "RelativeDocumentMoniker": "LibraryDataGrid\\Model\\LibraryModel.edmx",
+              "ToolTip": "C:\\Users\\D1ff\\source\\repos\\LibraryDataGrid\\LibraryDataGrid\\Model\\LibraryModel.edmx [Diagram1]",
+              "RelativeToolTip": "LibraryDataGrid\\Model\\LibraryModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-01T06:05:58.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
